@@ -1,4 +1,4 @@
-這邊說明各個環境的 Setting. 有什麼 Function 跟 Property. 
+這邊說明各個環境的 Spec
 
 ## classic control
 經典 RL 實驗環境
