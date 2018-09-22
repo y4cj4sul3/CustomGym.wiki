@@ -6,8 +6,6 @@ There are five target in far from agent and two checkpoint near to agent.
 
 Agent must go to the target trough the checkpoint. 
 
-Otherwise it won't get any rewards and will be punished.
-
 = Property =
 
 * gym-make id : OverCooked-v0
