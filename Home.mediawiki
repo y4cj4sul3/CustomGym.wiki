@@ -1,6 +1,6 @@
 This page introduces the specs of each environment.
 
-= custom_gym =
+= custom environments =
 The custom environments implemented by our in the gym environment.
 
 == classic control ==
@@ -31,17 +31,16 @@ mujoco environment: '''reacher-v2'''.
 ** [[reacher_gep.py]]
 
 == unity ==
-: ''''' deprecated now, not recommend to use '''''
 unity environments wrapped into gym environments.
 
-== utils ==
-: ''''' alpha version, not recommend to use '''''
+= utilities =
 utilities for env.
 
-= unity2gym =
-: ''''' deprecated now, not recommend to use '''''
-wrapper that use to wrap unity env to gym env.
+* [[record]] (alpha)
 
-= unity2 =
-: ''''' deprecated now, not recommend to use '''''
-wrapper that use to wrap unity env to rllab env.
+= wrapper =
+wrapper that use to wrap unity env
+
+* [[unity2rllab]] (deprecated)
+* [[unity2rllab]] (deprecated)
+ to gym env.
