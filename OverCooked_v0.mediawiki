@@ -1,4 +1,4 @@
-Task for mass-point trajectory oriented task
+Environment for mass-point trajectory oriented task.
 
 = Description = 
 
