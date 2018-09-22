@@ -1,4 +1,4 @@
-Environment for mass-point trajectory oriented task.
+Environment for reacher goal oriented task.
 
 = Description = 
 
