@@ -1,8 +1,5 @@
 This page introduces the specs of each environment.
 
-<--! hide toc -->
-__NOTOC__
-
 = custom environments =
 The custom environments implemented by our in the gym environment.
 
@@ -36,13 +33,15 @@ mujoco environment: '''reacher-v2'''.
 == unity ==
 unity environments wrapped into gym environments.
 
+* TBA
+
 = utilities =
-utilities for env.
+the utility wrapper that give env some utils.
 
 * [[record]] (alpha)
 
 = wrapper =
-wrapper that use to wrap unity env
+wrapper that use to wrap unity env to other env.
 
 * [[unity2gym]] (deprecated)
 * [[unity2rllab]] (deprecated)
