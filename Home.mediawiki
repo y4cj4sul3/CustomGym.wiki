@@ -38,7 +38,7 @@ unity environments wrapped into gym environments.
 = utilities =
 the utility wrapper that give env some utils.
 
-* [[record]] (alpha)
+* [[record]] (alpha version)
 
 = wrapper =
 wrapper that use to wrap unity env to other env.
