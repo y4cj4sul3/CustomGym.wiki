@@ -1,5 +1,30 @@
-five target, two checkpoint target
-agent must pass checkpoint and five target. otherwise, it can't get the reward and will be punished.
-* id: OverCooked-v0
-* state space: 4 + 7 (color code)
-* action space: 2
+Five target and two checkpoint. Square arena.
+
+= Description = 
+
+There are five target in far from agent and two checkpoint near to agent.
+
+Agent must go to the target trough the checkpoint. 
+
+Otherwise it won't get any rewards and will be punished.
+
+= Property =
+
+* gym-make id : OverCooked-v0
+* <code>env.state_space</code> : 4
+* <code>env.instr_space</code> : 2 + 5 (two one-hot vector)
+* <code>env.observation_space</code> : 4 + 2 + 5 = 11
+* <code>env.action_space</code> : 2
+
+= Reward =
+
+For RL training.
+
+* hit checkpoint: +0.5
+* hit target: +1
+* hit wrong target: -1
+* time penalty: - distance to the target * 0.1
+
+= Done Condition =
+
+Done when hit the target.
