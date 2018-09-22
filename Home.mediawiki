@@ -43,4 +43,3 @@ wrapper that use to wrap unity env
 
 * [[unity2rllab]] (deprecated)
 * [[unity2rllab]] (deprecated)
- to gym env.
