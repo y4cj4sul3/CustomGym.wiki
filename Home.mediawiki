@@ -7,7 +7,7 @@ The custom environments implemented by our in the gym environment.
 classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''', '''overcooked'''.
 
 * mountain-car
-** [[mountain_car.py]] (deprecated)
+** [[MountainCarEx-v0]] (deprecated)
 * mass-point
 ** [[MassPoint_v0|MassPoint-v0]]
 ** [[MassPointGEP_v0|MassPointGEP-v0]]
@@ -25,15 +25,15 @@ classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''',
 mujoco environment: '''reacher-v2'''.
 
 * reacher-v2
-** [[reacher.py]]
-** [[reacher_five_target.py]]
-** [[reacher_five_target_v1.py]]
-** [[reacher_gep.py]]
+** [[ReacherEx_v0|ReacherEx-v0]]
+** [[ReacherGEP_v0|ReacherGEP-v0]]
+** [[ReacherFiveTarget_v0|ReacherFiveTarget-v0]]
+** [[ReacherFiveTarget_v1|ReacherFiveTarget-v1]]
 
 == unity ==
 unity environments wrapped into gym environments.
 
-* TBA
+* [[Kobuki-v0]] (deprecated)
 
 = utilities =
 the utility wrapper that give env some utils.
