@@ -9,17 +9,17 @@ classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''',
 * mountain-car
 ** [[mountain_car.py]] (deprecated)
 * mass-point
-** [[mass_point.py]]
-** [[mass_point_gep.py]]
+** [[MassPoint_v0|MassPoint-v0]]
+** [[MassPointGEP_v0|MassPointGEP-v0]]
 * five-target
-** [[five_target.py]]
-** [[five_target_v1.py]]
-** [[five_target_color.py]]
-** [[five_target_color_random_face.py]]
+** [[FiveTarget_v0|FiveTarget-v0]]
+** [[FiveTarget_v1|FiveTarget-v1]]
+** [[FiveTargetColor_v0|FiveTargetColor-v0]]
+** [[FiveTargetColor_v1|FiveTargetColor-v1]]
 ** [[five_target_random_color.py]] (deprecated)
 ** [[five_target_random_color_v2.py]] (deprecated)
 * overcooked (a.k.a five-target traj-orient)
-** [[over_cooked.py]]
+** [[OverCooked_v0|OverCooked-v0]]
 
 == mujoco ==
 mujoco environment: '''reacher-v2'''.
