@@ -1,2 +1,26 @@
-* state space: 6 + 5
-* action space: 2
+Environment for mass-point trajectory oriented task.
+
+= Description = 
+
+There are five target in the area.
+
+Agent must hit target as soon as possible.
+
+= Property =
+
+* gym-make id : ReacherFiveTarget-v1
+* <code>env.state_space</code> : 6
+* <code>env.instr_space</code> : 5 (one-hot vector)
+* <code>env.observation_space</code> : 6 + 5 = 11
+* <code>env.action_space</code> : 2
+
+= Reward =
+
+For RL training.
+
+* hit target: +1
+* time penalty: -(distance to the target) + -(action control)
+
+= Done Condition =
+
+Done when hit the target or timeout.
