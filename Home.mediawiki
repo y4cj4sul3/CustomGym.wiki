@@ -1,4 +1,5 @@
 This page introduces the specs of each environment.
+__NOTOC__
 
 = custom environments =
 The custom environments implemented by our in the gym environment.
