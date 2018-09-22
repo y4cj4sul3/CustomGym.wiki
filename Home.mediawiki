@@ -1,4 +1,4 @@
-Introduction of this repositories.
+Introduction of this repository.
 
 = custom environments =
 The custom environments implemented by our in the gym environment.
