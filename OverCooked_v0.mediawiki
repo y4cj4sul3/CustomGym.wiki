@@ -1,7 +1,5 @@
 Environment for mass-point trajectory oriented task.
 
-{|align=right|__TOC__|}
-
 = Description = 
 
 There are five target in far from agent and two checkpoint near to agent.
