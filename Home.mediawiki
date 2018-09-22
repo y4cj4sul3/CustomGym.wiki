@@ -4,7 +4,7 @@ This page introduces the specs of each environment.
 The custom environments implemented by our in the gym environment.
 
 == classic control ==
-classic RL environment: '''mass-point''', '''five-target''', '''mountain-car'''. '''overcooked'''.
+classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''', '''overcooked'''.
 
 * mountain-car
 ** [[mountain_car.py]] (deprecated)
