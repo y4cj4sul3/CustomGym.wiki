@@ -3,17 +3,38 @@ This page introduces the specs of each environment.
 = custom_gym =
 The custom environments implemented by our in the gym environment.
 
-== [[classic control]] ==
-classic RL environment: '''mass-point''', '''five-target''', '''mountain-car'''.
+== classic control ==
+classic RL environment: '''mass-point''', '''five-target''', '''mountain-car'''. '''overcooked'''.
 
-== [[mujoco]] ==
+* mountain-car
+** [[mountain_car.py]] (deprecated)
+* mass-point
+** [[mass_point.py]]
+** [[mass_point_gep.py]]
+* five-target
+** [[five_target.py]]
+** [[five_target_v1.py]]
+** [[five_target_color.py]]
+** [[five_target_color_random_face.py]]
+** [[five_target_random_color.py]] (deprecated)
+** [[five_target_random_color_v2.py]] (deprecated)
+* overcooked (a.k.a five-target traj-orient)
+** [[over_cooked.py]]
+
+== mujoco ==
 mujoco environment: '''reacher-v2'''.
+
+* reacher-v2
+** [[reacher.py]]
+** [[reacher_five_target.py]]
+** [[reacher_five_target_v1.py]]
+** [[reacher_gep.py]]
 
 == unity ==
 : ''''' deprecated now, not recommend to use '''''
 unity environments wrapped into gym environments.
 
-== [[utils]] ==
+== utils ==
 : ''''' alpha version, not recommend to use '''''
 utilities for env.
 
