@@ -6,22 +6,14 @@ The custom environments implemented by our in the gym environment.
 == [[classic control]] ==
 classic RL environment: '''mass-point''', '''five-target''', '''mountain-car'''.
 
-== mujoco ==
+== [[mujoco]] ==
 mujoco environment: '''reacher-v2'''.
-
-=== reacher.py ===
-
-=== reacher_five_target.py ===
-
-=== reacher_five_target_v1.py ===
-
-=== reacher_gep.py ===
 
 == unity ==
 : ''''' deprecated now, not recommend to use '''''
 unity environments wrapped into gym environments.
 
-== utils ==
+== [[utils]] ==
 : ''''' alpha version, not recommend to use '''''
 utilities for env.
 
