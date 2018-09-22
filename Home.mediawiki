@@ -1,4 +1,6 @@
 This page introduces the specs of each environment.
+
+<--! hide toc -->
 __NOTOC__
 
 = custom environments =
@@ -42,5 +44,5 @@ utilities for env.
 = wrapper =
 wrapper that use to wrap unity env
 
-* [[unity2rllab]] (deprecated)
+* [[unity2gym]] (deprecated)
 * [[unity2rllab]] (deprecated)
