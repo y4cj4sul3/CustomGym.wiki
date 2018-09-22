@@ -1,7 +1,10 @@
+file_path: five_target_color_random_face.py
+
 five target, each target has its color code.
 target is around of the agent initially, random facing initially.
 circle arena
 anget start at (0, 0)
+
 * id: FiveTargetColor-v1
 * state space: 4 + 3 (color code)
 * action space: 2
