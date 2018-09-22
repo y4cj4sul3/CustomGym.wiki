@@ -1,8 +1,13 @@
-= classic control =
 classic RL environment: '''mass-point''', '''five-target''', '''mountain-car'''.
+
+= mountain car = 
+mountain car tasks
 
 == mountain_car.py ==
 : ''''' deprecated now, not recommend to use '''''
+
+= mass point = 
+mass point tasks
 
 == mass_point.py ==
 mass point, target can appear in any place.
@@ -19,6 +24,9 @@ agent start at (0, -.5)
 * action space: 2
 * max timesteps: 200
 
+= five target =
+five target tasks
+
 == five_target.py ==
 five target environment, five instruction (one-hot) to five target respectively.
 target is around of the agent initially
@@ -28,7 +36,7 @@ agent start at (0, 0)
 * state space: 4 + 5 (instruction)
 * action space: 2
 
-=== five_target_v1.py ===
+== five_target_v1.py ==
 five target environment, five instruction (one-hot) to five target respectively.
 target is in front of the agent initially
 square arena
@@ -60,6 +68,9 @@ anget start at (0, 0)
 
 == five_target_random_color_v2.py ==
 : ''''' deprecated now, not recommend to use '''''
+
+= over cooked = 
+mass point trajectory orient task
 
 == over_cooked.py ==
 five target, two checkpoint target
