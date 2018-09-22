@@ -16,8 +16,8 @@ classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''',
 ** [[FiveTarget_v1|FiveTarget-v1]]
 ** [[FiveTargetColor_v0|FiveTargetColor-v0]]
 ** [[FiveTargetColor_v1|FiveTargetColor-v1]]
-** [[five_target_random_color.py]] (deprecated)
-** [[five_target_random_color_v2.py]] (deprecated)
+** [[FiveTargetRandColor-v0]] (deprecated)
+** [[FiveTargetRandColor-v2]] (deprecated)
 * overcooked (a.k.a five-target traj-orient)
 ** [[OverCooked_v0|OverCooked-v0]]
 
