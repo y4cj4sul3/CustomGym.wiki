@@ -18,7 +18,7 @@ classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''',
 ** [[FiveTargetColor_v1|FiveTargetColor-v1]]
 ** [[FiveTargetRandColor-v0]] (deprecated)
 ** [[FiveTargetRandColor-v2]] (deprecated)
-* overcooked (a.k.a five-target traj-orient)
+* overcooked (a.k.a. five-target traj-orient)
 ** [[OverCooked_v0|OverCooked-v0]]
 
 == mujoco ==
@@ -29,7 +29,7 @@ mujoco environment: '''reacher-v2'''.
 ** [[ReacherGEP_v0|ReacherGEP-v0]]
 ** [[ReacherFiveTarget_v0|ReacherFiveTarget-v0]]
 ** [[ReacherFiveTarget_v1|ReacherFiveTarget-v1]]
-* reacher-overcooked
+* reacher-overcooked (a.k.a. reacher traj-oriented)
 ** [[ReacherOverCooked-v0]]
 
 == unity ==
