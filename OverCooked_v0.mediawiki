@@ -25,4 +25,4 @@ For RL training.
 
 = Done Condition =
 
-Done when hit the target.
+Done when hit the target or timeout.
