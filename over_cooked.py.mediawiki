@@ -1,0 +1,5 @@
+five target, two checkpoint target
+agent must pass checkpoint and five target. otherwise, it can't get the reward and will be punished.
+* id: OverCooked-v0
+* state space: 4 + 7 (color code)
+* action space: 2
