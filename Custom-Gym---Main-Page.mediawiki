@@ -1,41 +1,104 @@
 This page introduces the specs of each environment.
 
-== custom_gym ==
+= custom_gym =
 The custom environments implemented by our in the gym environment.
 
-=== classic control ===
-classic RL environment: '''mass-point''', '''mountain-car'''.
+== classic control ==
+classic RL environment: '''mass-point''', '''five-target''', '''mountain-car'''.
 
-==== five_target.py ====
+=== mountain_car.py ===
+: ''''' deprecated now, not recommend to use '''''
+
+=== mass_point.py ===
+mass point, target can appear in any place.
+* id: MassPoint-v0
+* state space: 4 + 2 (task place)
+* action space: 2
+* max timesteps: 200
+
+=== mass_point_gep.py ===
+mass point for gep algorithm.
+agent start at (0, -.5)
+* id: MassPoint-v0
+* state MassPointGEP: 4 + 2 (task place)
+* action space: 2
+* max timesteps: 200
+
+=== five_target.py ===
 five target environment, five instruction (one-hot) to five target respectively.
 target is around of the agent initially
 circle arena
+agent start at (0, 0)
 * id: FiveTarget-v0
 * state space: 4 + 5 (instruction)
 * action space: 2
 
-==== five_target_v1.py ====
+=== five_target_v1.py ===
 five target environment, five instruction (one-hot) to five target respectively.
 target is in front of the agent initially
 square arena
+agent start at (0, -.5)
 * id: FiveTarget-v1
 * state space: 4 + 5 (instruction)
 * action space: 2
 
-==== five_target_color.py ===
+=== five_target_color.py ===
 five target, each target has its color code.
 target is around of the agent initially
 circle arena
+agent start at (0, 0)
 * id: FiveTargetColor-v0
 * state space: 2 + 3 (color code)
 * action space: 2
 
-====
+=== five_target_color_random_face.py ===
+five target, each target has its color code.
+target is around of the agent initially, random facing initially.
+circle arena
+anget start at (0, 0)
+* id: FiveTargetColor-v1
+* state space: 4 + 3 (color code)
+* action space: 2
 
-=== mujoco ===
+=== five_target_random_color.py ===
+: ''''' deprecated now, not recommend to use '''''
+
+=== five_target_random_color_v2.py ===
+: ''''' deprecated now, not recommend to use '''''
+
+=== over_cooked.py ===
+five target, two checkpoint target
+agent must pass checkpoint and five target. otherwise, it can't get the reward and will be punished.
+* id: OverCooked-v0
+* state space: 4 + 7 (color code)
+* action space: 2
+
+== mujoco ==
 mujoco environment: '''reacher-v2'''.
 
-== unity2rllab ==
-''''' 
+=== reacher.py ===
 
-== unity2
+=== reacher_five_target.py ===
+
+=== reacher_five_target_v1.py ===
+
+=== reacher_gep.py ===
+
+== unity ==
+: ''''' deprecated now, not recommend to use '''''
+unity environments wrapped into gym environments.
+
+== utils ==
+: ''''' alpha version, not recommend to use '''''
+utilities for env.
+
+=== recoder.py ===
+record the episode in env.
+
+= unity2gym =
+: ''''' deprecated now, not recommend to use '''''
+wrapper that use to wrap unity env to gym env.
+
+= unity2 =
+: ''''' deprecated now, not recommend to use '''''
+wrapper that use to wrap unity env to rllab env.
