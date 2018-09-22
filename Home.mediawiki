@@ -1,4 +1,4 @@
-This page introduces the specs of each environment.
+Introduction of this repositories.
 
 = custom environments =
 The custom environments implemented by our in the gym environment.
