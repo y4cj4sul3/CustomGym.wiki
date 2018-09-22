@@ -1,0 +1,41 @@
+This page introduces the specs of each environment.
+
+== custom_gym ==
+The custom environments implemented by our in the gym environment.
+
+=== classic control ===
+classic RL environment: '''mass-point''', '''mountain-car'''.
+
+==== five_target.py ====
+five target environment, five instruction (one-hot) to five target respectively.
+target is around of the agent initially
+circle arena
+* id: FiveTarget-v0
+* state space: 4 + 5 (instruction)
+* action space: 2
+
+==== five_target_v1.py ====
+five target environment, five instruction (one-hot) to five target respectively.
+target is in front of the agent initially
+square arena
+* id: FiveTarget-v1
+* state space: 4 + 5 (instruction)
+* action space: 2
+
+==== five_target_color.py ===
+five target, each target has its color code.
+target is around of the agent initially
+circle arena
+* id: FiveTargetColor-v0
+* state space: 2 + 3 (color code)
+* action space: 2
+
+====
+
+=== mujoco ===
+mujoco environment: '''reacher-v2'''.
+
+== unity2rllab ==
+''''' 
+
+== unity2
