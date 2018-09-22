@@ -1,4 +1,4 @@
-Five target and two checkpoint. Square arena.
+Task for mass-point trajectory oriented task
 
 = Description = 
 
