@@ -1,0 +1,7 @@
+five target environment, five instruction (one-hot) to five target respectively.
+target is around of the agent initially
+circle arena
+agent start at (0, 0)
+* id: FiveTarget-v0
+* state space: 4 + 5 (instruction)
+* action space: 2
