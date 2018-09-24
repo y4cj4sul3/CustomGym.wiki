@@ -30,7 +30,7 @@ mujoco environment: '''reacher-v2'''.
 ** [[ReacherFiveTarget_v0|ReacherFiveTarget-v0]]
 ** [[ReacherFiveTarget_v1|ReacherFiveTarget-v1]]
 * reacher-overcooked (a.k.a. reacher traj-oriented)
-** [[ReacherOverCooked-v0]]
+** [[ReacherOverCooked_v0|ReacherOverCooked-v0]]
 
 == unity ==
 unity environments wrapped into gym environments.
