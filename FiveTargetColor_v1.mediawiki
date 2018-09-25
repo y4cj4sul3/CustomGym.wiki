@@ -6,5 +6,5 @@ circle arena
 anget start at (0, 0)
 
 * id: FiveTargetColor-v1
-* state space: 4 + 3 (color code)
+* state space: 4 + 5 (one-hot)
 * action space: 2
