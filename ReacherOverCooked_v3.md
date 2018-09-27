@@ -1,7 +1,6 @@
-Reacher Trajectory Oriented
-
-- location
-- env_id: ReacherOverCooked-v3
+- Name: ReacherOverCooked-v3
+- Category: Mujoco
+- Description: Reacher Trajectory Oriented
 
 # Instruction Space
   - description: checkpoint(2 dim one-hot), final target(5, dim one-hot)
