@@ -36,14 +36,14 @@ initialization | [0, -0.5, 0, 1]
 
 Name           | Value
 ---------------|--------------
-dimension      | 7
+dimension      | 2 + 5
 range          | [-1, 1] * 2, [0 or 1] * 5
 initialization | initialize to 0
 
 ## Goal
-- description: checkpoint * 2, target * 5
+- description: target * 5
 - coord: 
-    - checkpoint: [0, 0.25] and [0, -0.25]
+    - checkpoint: N/A
     - final: degree of [18, 54, 90, 126, 162]
 - check range: target_size = 0.05
 
