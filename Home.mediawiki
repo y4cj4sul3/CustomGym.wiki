@@ -8,18 +8,18 @@ classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''',
 
 * mountain-car
 ** [[MountainCarEx-v0]] (deprecated)
+
 * mass-point
-** [[MassPoint_v0|MassPoint-v0]]
-** [[MassPointGEP_v0|MassPointGEP-v0]]
-* five-target
 ** [[FiveTarget_v0|FiveTarget-v0]]
 ** [[FiveTarget_v1|FiveTarget-v1]]
-** [[FiveTargetColor_v0|FiveTargetColor-v0]]
-** [[FiveTargetColor_v1|FiveTargetColor-v1]]
+** [[OverCooked_v0|OverCooked-v0]]
+
+** [[MassPoint_v0|MassPoint-v0]] (deprecated)
+** [[FiveTargetColor_v0|FiveTargetColor-v0]] (deprecated)
+** [[FiveTargetColor_v1|FiveTargetColor-v1]] (deprecated)
 ** [[FiveTargetRandColor-v0]] (deprecated)
 ** [[FiveTargetRandColor-v2]] (deprecated)
-* overcooked (a.k.a. five-target traj-orient)
-** [[OverCooked_v0|OverCooked-v0]]
+** [[MassPointGEP_v0|MassPointGEP-v0]] (deprecated)
 
 == mujoco ==
 mujoco environment: '''reacher-v2'''.
