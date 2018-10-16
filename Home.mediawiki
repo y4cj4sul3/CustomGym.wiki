@@ -7,7 +7,7 @@ The custom environments implemented by our in the gym environment.
 classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''', '''overcooked'''.
 
 * mountain-car
-** [[MountainCarEx-v0]] (deprecated)
+** [[MountainCarEx-v0]]
 
 * mass-point
 ** [[MassPointGoal-v0|MassPointGoal-v0]]
