@@ -1,5 +1,0 @@
-mass point, target can appear in any place.
-* id: MassPoint-v0
-* state space: 4 + 2 (task place)
-* action space: 2
-* max timesteps: 200
