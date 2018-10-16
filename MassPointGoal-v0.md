@@ -1,5 +1,5 @@
 # Overview
-- Name: FiveTarget-v1
+- Name: MassPointGoal-v0
 - Category: Classic Control
 - Description: MassPoint Goal Oriented
 
