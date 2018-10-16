@@ -4,7 +4,7 @@
 - Description: MassPoint Goal Oriented
 
 ## Instruction Space
-- description: 由左到右依序對應各個 target 的 one-hot vector
+由左到右依序對應各個 target 的 one-hot vector
 
 Name           | Value
 ---------------|--------------
@@ -13,8 +13,8 @@ range          | 0 or 1
 initialization | random initialization
 
 
-## Actions
-- description: 旋轉
+## Action Space
+旋轉
 
 Name           | Value
 ---------------|-------------- 
@@ -23,7 +23,7 @@ range          | [-1, 1]
 initialization | N/A
 
 ## States Space
-- description: x coord, y coord, x facing, y facing
+x coord, y coord, x facing, y facing
 
 Name           | Value
 ---------------|--------------
@@ -32,7 +32,7 @@ range          | [-1, 1] * 4
 initialization | [0, -0.5, 0, 1]
 
 ## Observation
-- description: x coord, y coord, instruction (of 5 dim)
+x coord, y coord, instruction (of 5 dim)
 
 Name           | Value
 ---------------|--------------
