@@ -1,5 +1,5 @@
 # Overview
-Refer to: [MassPointGoal-v0](https://github.com/y4cj4sul3/CustomGym/wiki/MassPointTraj-v0)
+Refer to: [MassPointTraj-v0](https://github.com/y4cj4sul3/CustomGym/wiki/MassPointTraj-v0)
 
 ## Instruction Space
 pseudo instruction.
