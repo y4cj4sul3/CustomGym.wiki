@@ -1,9 +1,0 @@
-file: mass_point_gep.py
-
-mass point for gep algorithm.
-agent start at (0, -.5)
-
-* id: MassPointGEP-v0
-* state MassPointGEP: 4 + 2 (task place)
-* action space: 2
-* max timesteps: 200
