@@ -8,7 +8,7 @@ Agent must go to the target trough the checkpoint.
 
 = Property =
 
-* gym-make id : OverCooked-v0
+* gym-make id : MassPointTraj-v0
 * <code>env.state_space</code> : 4
 * <code>env.instr_space</code> : 2 + 5 (two one-hot vector)
 * <code>env.observation_space</code> : 4 + 2 + 5 = 11
