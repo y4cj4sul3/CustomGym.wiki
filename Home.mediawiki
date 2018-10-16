@@ -14,22 +14,12 @@ classic RL environment: '''mass-point''', '''five-target''', '''mountain-car''',
 ** [[FiveTarget_v1|FiveTarget-v1]]
 ** [[OverCooked_v0|OverCooked-v0]]
 
-** [[MassPoint_v0|MassPoint-v0]] (deprecated)
-** [[FiveTargetColor_v0|FiveTargetColor-v0]] (deprecated)
-** [[FiveTargetColor_v1|FiveTargetColor-v1]] (deprecated)
-** [[FiveTargetRandColor-v0]] (deprecated)
-** [[FiveTargetRandColor-v2]] (deprecated)
-** [[MassPointGEP_v0|MassPointGEP-v0]] (deprecated)
-
 == mujoco ==
 mujoco environment: '''reacher-v2'''.
 
 * reacher-v2
-** [[ReacherEx_v0|ReacherEx-v0]]
-** [[ReacherGEP_v0|ReacherGEP-v0]]
 ** [[ReacherFiveTarget_v0|ReacherFiveTarget-v0]]
 ** [[ReacherFiveTarget_v1|ReacherFiveTarget-v1]]
-* reacher-overcooked (a.k.a. reacher traj-oriented)
 ** [[ReacherOverCooked_v0|ReacherOverCooked-v0]]
 
 == unity ==
@@ -37,13 +27,13 @@ unity environments wrapped into gym environments.
 
 * [[Kobuki-v0]] (deprecated)
 
-= utilities =
-the utility wrapper that give env some utils.
+= utils =
+Wrappers provide some utils.
 
-* [[record]] (alpha version)
+* [[record]]
 
 = wrapper =
-wrapper that use to wrap unity env to other env.
+Wrappers for other envs.
 
 * [[unity2gym]] (deprecated)
 * [[unity2rllab]] (deprecated)
