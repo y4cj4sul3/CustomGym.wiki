@@ -1,5 +1,5 @@
 # Overview
-- Name: ReacherOverCooked-v3
+- Name: ReacherTraj-v0
 - Category: Mujoco
 - Description: Reacher Trajectory Oriented
 
