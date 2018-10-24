@@ -1,6 +1,6 @@
 Introduction of this repository.
 
-= custom environment =
+= Custom environment =
 The custom environments implemented by our in the gym environment.
 
 == classic control ==
@@ -33,12 +33,12 @@ unity environments wrapped into gym environments.
 
 * [[Kobuki-v0]] (deprecated)
 
-= utilities =
+= Utilities =
 Wrappers provide some utils.
 
 * [[recorder]]
 
-= wrappers =
+= Wrappers =
 Wrappers for other envs.
 
 * [[unity2gym]] (deprecated)
