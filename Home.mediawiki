@@ -1,6 +1,6 @@
 Introduction of this repository.
 
-= custom environments =
+= custom environment =
 The custom environments implemented by our in the gym environment.
 
 == classic control ==
