@@ -28,7 +28,7 @@ mujoco environment: '''reacher-v2'''.
 ** [[ReacherTrajInstr-v0|ReacherTrajInstr-v0]]
 ** [[ReacherTrajAction-v0|ReacherTrajAction-v0]]
 
-== unity ==
+== Unity ==
 unity environments wrapped into gym environments.
 
 * [[Kobuki-v0]] (deprecated)
