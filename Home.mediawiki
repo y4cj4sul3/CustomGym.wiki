@@ -33,12 +33,12 @@ unity environments wrapped into gym environments.
 
 * [[Kobuki-v0]] (deprecated)
 
-= utils =
+= utilities =
 Wrappers provide some utils.
 
 * [[recorder]]
 
-= wrapper =
+= wrappers =
 Wrappers for other envs.
 
 * [[unity2gym]] (deprecated)
